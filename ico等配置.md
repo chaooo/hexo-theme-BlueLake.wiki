@@ -20,3 +20,11 @@ show_category_count: true
 ``` yml
 widgets_on_small_screens: true 
 ```
+
+- 卜算子阅读次数统计
+
+打开主题配置文件themes/BlueLake/_config.yml，添加：
+``` yml
+busuanzi: true
+```
+若设置为`true`将计算文章的阅读量(Hits)，并显示在文章标题下的`小手图标`旁。
