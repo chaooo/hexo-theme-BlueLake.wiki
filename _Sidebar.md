@@ -4,3 +4,4 @@
 3. [设置菜单](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E8%AE%BE%E7%BD%AE%E8%8F%9C%E5%8D%95)
 4. [添加about页面](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E6%B7%BB%E5%8A%A0about%E9%A1%B5)
 5. [订阅与网站地图](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E8%AE%A2%E9%98%85%E4%B8%8E%E7%BD%91%E7%AB%99%E5%9C%B0%E5%9B%BE)
+6. [ico等配置](https://github.com/chaooo/hexo-theme-BlueLake/wiki/ico%E7%AD%89%E9%85%8D%E7%BD%AE)
