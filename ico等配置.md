@@ -13,6 +13,7 @@ show_category_count: true
 ```
 
 - 小屏幕显示侧边栏
+
 `widgets_on_small_screens`——是否在小屏显示侧边栏，若`true`,则侧边栏挂件将显示在底部，`false`则不显示。
 打开主题配置文件themes/BlueLake/_config.yml，添加：
 ``` yml
