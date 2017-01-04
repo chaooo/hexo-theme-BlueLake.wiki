@@ -7,3 +7,4 @@
 6. [ico等配置](https://github.com/chaooo/hexo-theme-BlueLake/wiki/ico%E7%AD%89%E9%85%8D%E7%BD%AE)
 7. [添加评论](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA)
 8. [添加微博秀](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E6%B7%BB%E5%8A%A0%E5%BE%AE%E5%8D%9A%E7%A7%80)
+9. [添加百度统计](https://github.com/chaooo/hexo-theme-BlueLake/wiki/%E6%B7%BB%E5%8A%A0%E7%99%BE%E5%BA%A6%E7%BB%9F%E8%AE%A1)
