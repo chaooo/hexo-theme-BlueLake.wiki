@@ -1,8 +1,8 @@
 1. 修改站点图标
 
 站点图标存放在主题的`Source`目录下，已经默认为您准备了两张图片。您也可以自己设计站点LOGO。
-您需要准备一张ico格式并命名为** favicon.ico **，请将其放入hexo目录的`source`文件夹，建议大小：32px X 32px。
-您需要为苹果设备添加网站徽标，请命名为** apple-touch-icon.png **的图像放入hexo目录的“source”文件夹中，建议大小为：114px X 114px。
+您需要准备一张ico格式并命名为 *favicon.ico* ，请将其放入hexo目录的`source`文件夹，建议大小：32px X 32px。
+您需要为苹果设备添加网站徽标，请命名为 *apple-touch-icon.png* 的图像放入hexo目录的“source”文件夹中，建议大小为：114px X 114px。
 (有很多网站都可以在线生成ico格式的图片。)
 
 2. 显示分类下的文章数
