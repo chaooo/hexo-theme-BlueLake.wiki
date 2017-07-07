@@ -4,13 +4,29 @@ hexo new page 'about'
 ```
 打开打开主题配置文件`themes/BlueLake/_config.yml`，补全关于我页面的详细信息：
 ``` yml
-# About page 
+# About page
 about:
-  photo_url: ## 头像的链接地址
-  email: ## 个人邮箱 
-  weibo_url: ## 微博主页链接地址
-  weibo_name: ## 微博用户名 
-  github_url: ## github主页链接地址
-  github_name: ## github用户名
+  photo_url: ## Your photo e.g. http://obzf7z93c.bkt.clouddn.com/themeauthor.jpg
+  items:
+  - label: email
+    icon: fa-email
+    url: ## Your email with mailto: e.g.  mailto:zhenggchaoo@gmail.com
+    title: ## Your email e.g.  zhenggchaoo@gmail.com
+  - label: github
+    icon: fa-github
+    url: ## Your github'url e.g.  https://github.com/chaooo
+    title: ## Your github'name e.g.  chaooo
+  - label: weibo
+    icon: fa-weibo
+    url: ## Your weibo's url e.g.  http://weibo.com/zhengchaooo
+    title: ## Your weibo's name e.g.  秋过冬漫长
+  - label: twitter
+    icon: fa-twitter
+    url:
+    title:
+  - label: facebook
+    icon: fa-facebook
+    url:
+    title:
 ```
 - 当然您也可以自定义重新布局about页面，只需要修改`layout/page.jade`模板就好。
